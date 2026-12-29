@@ -14,6 +14,7 @@ If you have a minute, start with [Expertise](https://achintya-portfolio.onrender
 | --- | --- |
 | [About](https://achintya-portfolio.onrender.com/#about) | My background, current degree and interest in building complete web applications |
 | [Expertise](https://achintya-portfolio.onrender.com/#expertise) | Expandable groups covering frontend, backend, programming and development tools |
+| [Projects](https://achintya-portfolio.onrender.com/#projects) | Two interactive demos and a direct link to public chatbot source |
 | [Journey](https://achintya-portfolio.onrender.com/#journey) | Internship experience, academic milestones and AI certificates |
 | [Contact](https://achintya-portfolio.onrender.com/#contact) | Direct links to email, phone, GitHub and my résumé |
 
